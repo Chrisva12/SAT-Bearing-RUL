@@ -1,0 +1,13 @@
+Windmill Order
+  Health_Indicator
+  Train_RUL_Model
+  Partial_RUL
+  MLP_RUL
+
+
+IMS Order
+  HI_IMS
+  Train_IMS
+  HI_Others
+  RUL_IMS
+    Can change read location in cofig for different Bearings
